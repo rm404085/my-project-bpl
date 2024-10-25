@@ -1,5 +1,4 @@
-{
-    "players": [
+ [
       {
         "playerId": 1,
         "name": "Virat Kohli",
@@ -35,7 +34,7 @@
         "name": "Jos Buttler",
         "country": "England",
         "image": "https://i.ibb.co.com/6HBQY0M/images-1.jpg",
-        "role": "Wicketkeeper-Batsman",
+        "role": "W-Batsman",
         "battingType": "Right-hand bat",
         "bowlingType": "N/A",
         "biddingPrice": 1400000
@@ -95,11 +94,11 @@
         "name": "Quinton de Kock",
         "country": "South Africa",
         "image": "https://i.ibb.co.com/8spBRSJ/download.jpg",
-        "role": "Wicketkeeper-Batsman",
+        "role": "Wk-Batsman",
         "battingType": "Left-hand bat",
         "bowlingType": "N/A",
         "biddingPrice": 1600000
       }
     ]
-  }
+  
   
