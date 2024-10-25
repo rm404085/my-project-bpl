@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 
-const Main = () => {
+const Main = ({handleIsActiveStatus,isActive,showAvailable }) => {
 
     const [players, setPlayers] = useState([])
 
@@ -20,8 +20,8 @@ const Main = () => {
                     <h2 className="font-bold">Available Players</h2>
                 </div>
                 <div className="flex gap-2">
-                    <button className="btn">Available</button>
-                    <button className="btn">Selected (0)</button>
+                    <button onClick={() =>handleIsActiveStatus('available')} className={`${isActive.available ? "btn bg-green-600  ":"btn" }`}>Available</button>
+                    <button onClick={() =>handleIsActiveStatus('selected')} className={`${isActive.available?"btn":"btn bg-green-600" }`}>Selected (0)</button>
                 </div>
             </div>
             <div className="mt-7 grid md:grid-cols-3 gap-10 ">
