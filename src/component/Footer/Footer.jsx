@@ -1,28 +1,33 @@
-
+import './Footer.css'
+import footer from '../../assets/image/logo-footer.png'
 
 const Footer = () => {
     return (
-        <div>
-            <footer className="footer bg-neutral text-neutral-content p-10">
+        <div className="relative bg-neutral ">
+          <div className='flex items-center justify-center'>
+                <img src={footer} alt="" />
+              </div>
+            <footer className="footer   text-neutral-content p-10">
+              
   <nav>
-    <h6 className="footer-title">Services</h6>
-    <a className="link link-hover">Branding</a>
-    <a className="link link-hover">Design</a>
-    <a className="link link-hover">Marketing</a>
-    <a className="link link-hover">Advertisement</a>
+   <h2>About Us</h2>
+   <p className="w-[290px] text-xs text-gray-500" >We are a passionate team dedicated to providing the best services to our customers.</p>
   </nav>
   <nav>
-    <h6 className="footer-title">Company</h6>
-    <a className="link link-hover">About us</a>
+    <h6 className="footer-title">Quick Link</h6>
+    <a className="link link-hover">Home</a>
+    <a className="link link-hover">Service</a>
+    <a className="link link-hover">About</a>
     <a className="link link-hover">Contact</a>
-    <a className="link link-hover">Jobs</a>
-    <a className="link link-hover">Press kit</a>
   </nav>
   <nav>
-    <h6 className="footer-title">Legal</h6>
-    <a className="link link-hover">Terms of use</a>
-    <a className="link link-hover">Privacy policy</a>
-    <a className="link link-hover">Cookie policy</a>
+    <h6 className="footer-title">Subscribe</h6>
+    <p className="text-xs text-gray-400">Subscribe to our newsletter for the latest updates.</p>
+    <div>
+    <input type="text" placeholder="Enter Your Email" className="input input-bordered w-full max-w-xs"  />
+    <button className="btn mt-3 bg-orange-800">Subscribe</button>
+    </div>
+   
   </nav>
 </footer>
         </div>

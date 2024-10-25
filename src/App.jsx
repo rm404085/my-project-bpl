@@ -16,8 +16,17 @@ const [isActive , setIsactive] = useState({
   available : true,
   status :'active'
 })
+const [selectedPlayers, setSelectedPlayers] = useState([])
 
 
+const choosePlayer = (player) => {
+  if (userMoney < player.biddingPrice) {
+    alert('Not enough coins to select this player!');
+  } else {
+    setSelectedPlayers([...selectedPlayers, player]);
+    setUsermoney(userMoney - player.biddingPrice);
+  }
+};
 
 
 
@@ -38,16 +47,7 @@ const [isActive , setIsactive] = useState({
     }
   }
 
-  const  showAvailable=()=> {
-    document.getElementById('donation').classList.remove('hidden');
-    document.getElementById('history').classList.add('hidden');
-    
-}
-const showSelected =()=> {
-    document.getElementById('donation').classList.add('hidden');
-    document.getElementById('history').classList.remove('hidden');
-}
-
+  
   console.log(isActive)
   return (
     <>
@@ -69,15 +69,17 @@ const showSelected =()=> {
       <Main
        isActive ={isActive }
       handleIsActiveStatus={handleIsActiveStatus}
-      showAvailable={showAvailable}
+      choosePlayer={choosePlayer}
+      selectedPlayers={selectedPlayers}
+      
       
       ></Main>
       {/* card sectionn */}
 
-      <Card></Card>
+      <Card ></Card>
 
       {/* footer section */}
-      <Footer></Footer>
+      <Footer ></Footer>
 
       
     </>
