@@ -12,7 +12,7 @@ const Header = ({userMoney}) => {
                 <p className='text-gray-600 text-sm'>Teams</p>
                 <p className='text-gray-600 text-sm'>Schedules</p>
                 <button className=' btn bg-white border border-b-slate-300 rounded-xl'>{userMoney} Coin 
-                <i className="fa-solid fa-coins text-orange-400"></i>
+                <i className="fa-solid fa-coins text-green-600"></i>
                     
                 </button>
             </div>

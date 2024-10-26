@@ -1,7 +1,12 @@
 import { useEffect, useState } from "react";
 import Selected from "./Selected"
 
-const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,handleRemoveButton,handleAddBtton }) => {
+
+const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,handleRemoveButton,handleAddBtton}) => {
+
+  
+
+
   const [players, setPlayers] = useState([]);
   const [showAvailable, setShowAvailable] = useState(true);
 
@@ -22,6 +27,8 @@ const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,ha
             onClick={() => {
               handleIsActiveStatus('available');
               setShowAvailable(true);
+             
+              
             }}
             className={`${isActive.available ? "btn bg-green-600" : "btn"}`}
           >
@@ -36,6 +43,7 @@ const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,ha
           >
             Selected ({selectedPlayers.length})
           </button>
+          
         </div>
       </div>
       
@@ -75,7 +83,7 @@ const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,ha
                   <button 
                     onClick={() => {choosePlayer(player);
                       handleAddBtton(player.playerId)}}
-                    className="btn text-xs"
+                    className="btn text-xs bg-green-600"
                   >
                     Choose Player
                   </button>
@@ -87,7 +95,7 @@ const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,ha
       ) : (
         <div className="mt-7  ">
           <div className="text-black font-bold">
-                <h3>Selected Players :({selectedPlayers.length}/10)</h3>
+                <h3>Selected Players :({selectedPlayers.length}/6)</h3>
                 
             </div>
           {selectedPlayers.map((selectedPlayer, idx) => (
