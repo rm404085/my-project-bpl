@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import Selected from "./Selected"
 
 
-const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,handleRemoveButton,handleAddBtton}) => {
+const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,handleRemoveButton,handleAddBtton }) => {
 
   
 

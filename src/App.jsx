@@ -44,7 +44,7 @@ function App() {
     );
 
     if (isExist) {
-      alert("Player already exists");
+      toast("Player already exists");
       return;
     }
 
@@ -80,7 +80,8 @@ function App() {
 
       {/* Banner Section */}
       <Banner handleUserMoney={handleUserMoney}
-               handleShowToast={handleShowToast}
+              handleShowToast={handleShowToast}
+              
        />
 
       {/* Main Section */}
@@ -91,6 +92,7 @@ function App() {
         selectedPlayers={selectedPlayers}
         handleRemoveButton={handleRemoveButton}
         handleAddButton={handleAddButton}
+       
         
       />
 
