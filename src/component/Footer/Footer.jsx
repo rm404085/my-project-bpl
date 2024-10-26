@@ -1,11 +1,11 @@
-import './Footer.css'
+
 import footer from '../../assets/image/logo-footer.png'
 
 const Footer = () => {
     return (
-        <div className="relative bg-neutral ">
-          <div className='flex items-center justify-center'>
-                <img src={footer} alt="" />
+        <div className="relative top-32 -z-30  bg-neutral ">
+          <div className='flex  items-center justify-center'>
+                <img className='mt-32' src={footer} alt="" />
               </div>
             <footer className="footer   text-neutral-content p-10">
               

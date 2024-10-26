@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import Selected from "./Selected"
 
-const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers }) => {
+const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers,handleRemoveButton,handleAddBtton }) => {
   const [players, setPlayers] = useState([]);
   const [showAvailable, setShowAvailable] = useState(true);
 
@@ -73,7 +73,8 @@ const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers })
                 <div className="flex justify-between items-center ml-4">
                   <p className="text-xs font-bold">Price: ${player.biddingPrice}</p>
                   <button 
-                    onClick={() => choosePlayer(player)}
+                    onClick={() => {choosePlayer(player);
+                      handleAddBtton(player.playerId)}}
                     className="btn text-xs"
                   >
                     Choose Player
@@ -85,8 +86,15 @@ const Main = ({ handleIsActiveStatus, isActive, choosePlayer, selectedPlayers })
         </div>
       ) : (
         <div className="mt-7  ">
+          <div className="text-black font-bold">
+                <h3>Selected Players :({selectedPlayers.length}/10)</h3>
+                
+            </div>
           {selectedPlayers.map((selectedPlayer, idx) => (
-            <Selected key={idx} selectedPlayer={selectedPlayer} />
+            <Selected key={idx} 
+            
+            handleRemoveButton={handleRemoveButton}
+            selectedPlayer={selectedPlayer} />
           ))}
         </div>
       )}

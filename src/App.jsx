@@ -17,9 +17,37 @@ const [isActive , setIsactive] = useState({
   status :'active'
 })
 const [selectedPlayers, setSelectedPlayers] = useState([])
+const maxPlayers = 10;
+
+// const [preparedPlayers,setPreparedplayers] = useState([])
+
+const handleRemoveButton = (id) => {
+  console.log(id)
+
+  setSelectedPlayers(selectedPlayers.filter((selectedPlayer) => selectedPlayer.playerId!== id));
+ 
+  
+
+}
+const handleAddBtton = (player) => {
+   
+    
+  
+  if (selectedPlayers.length >= maxPlayers) {
+    alert('Maximum of 10 players can be selected');
+    return;
+  }
+}
 
 
 const choosePlayer = (player) => {
+  const isExsit = selectedPlayers.find((p) => p.playerId=== player.playerId)
+
+  if(isExsit){
+    alert('player already exists');
+  }
+
+
   if (userMoney < player.biddingPrice) {
     alert('Not enough coins to select this player!');
   } else {
@@ -71,7 +99,8 @@ const choosePlayer = (player) => {
       handleIsActiveStatus={handleIsActiveStatus}
       choosePlayer={choosePlayer}
       selectedPlayers={selectedPlayers}
-      
+      handleRemoveButton={handleRemoveButton}
+      handleAddBtton={handleAddBtton}
       
       ></Main>
       {/* card sectionn */}

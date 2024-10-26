@@ -1,10 +1,12 @@
 
 
-const Selected = ({selectedPlayer}) => {
+const Selected = ({selectedPlayer,handleRemoveButton}) => {
 
-    const {name,image,battingType}=selectedPlayer
+    const {name,image,battingType,playerId}=selectedPlayer
     return (
+        
         <div className="mt-4">
+            
             <div className="flex gap-6 p-8 shadow-2xl rounded-xl ">
                 <div >
                     <img className="w-8 rounded-full" src={image} alt="" />
@@ -13,7 +15,7 @@ const Selected = ({selectedPlayer}) => {
                     <h3>{name}</h3>
                     <p>{battingType}</p>
                 </div>
-                <i className="fa-solid fa-trash text-red-800 ml-auto "></i>
+                <i onClick={()=>handleRemoveButton(playerId)} className="fa-solid fa-trash text-red-800 ml-auto "></i>
             </div>
         </div>
     );
